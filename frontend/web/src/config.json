@@ -1,0 +1,5 @@
+{
+  "network": "https://sepolia.infura.io/v3/96406da962744120afbe0cf64c8bd7b3",
+  "contractAddress": "0x635A34b19C6f6B351030D103C9f917A5a280Ef34",
+  "deployer": "0xE621913418307Ce069c4Da17ea438d343e493fe4"
+}
